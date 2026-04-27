@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+.vscode/
+.idea/
+coverage/
+
+# 시연용 일시 산출물 (재현 가능)
+_workspace/daejeon_water_2024.csv
+_workspace/lofin_dataset_list.json
+_workspace/lofin_api_specs.json

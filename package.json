@@ -1,0 +1,52 @@
+{
+  "name": "lofin-api-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for 지방재정365 OpenAPI (146 datasets)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "lofin-api-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "vitest run tests/integration"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "lofin365",
+    "지방재정",
+    "fiscal",
+    "korea",
+    "open-api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0",
+    "dotenv": "^16.4.5",
+    "fast-xml-parser": "^4.5.0",
+    "p-retry": "^6.2.0",
+    "p-limit": "^6.1.0",
+    "opossum": "^8.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/opossum": "^8.1.0",
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0",
+    "vitest": "^2.1.0"
+  }
+}
